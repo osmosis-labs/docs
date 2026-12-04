@@ -26,4 +26,10 @@ Cosmos-wide libraries commonly used when building Osmosis frontends and integrat
 - [chain-registry](https://github.com/cosmos/chain-registry): the canonical source of chain metadata, assets, and IBC connections.
 - [ts-codegen](https://github.com/hyperweb-io/ts-codegen): generate TypeScript clients and message composers from CosmWasm contract schemas.
 
+## Data APIs
+
+Hosted APIs that return Osmosis wallet and market data without running your own node or indexer:
+
+- [CoinStats API](https://coinstats.app/api?utm_source=osmosis&utm_medium=ecosystem_listing): REST API for Osmosis wallet balances, including staked OSMO and pending staking rewards (connection ID `osmosis-wallet`), plus crypto prices and market data from 200+ exchanges. See the [docs](https://coinstats.app/api-docs/wallet/other-chains); the free plan includes 20,000 credits per month.
+
 If you represent a project interested in being listed, we welcome your contribution. Kindly submit a Pull Request at [github.com/osmosis-labs/docs](https://github.com/osmosis-labs/docs).
