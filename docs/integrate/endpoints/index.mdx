@@ -35,6 +35,24 @@ For more information how to integrate with each endpoints, please refer to the [
 
 For an independent latency and reliability comparison of public Osmosis RPC endpoints, see the [OpenChainBench Osmosis RPC benchmark](https://openchainbench.com/benchmarks/osmosis-rpc). It covers `rpc.osmosis.zone` and a set of community providers, with latency (p50/p90/p99), reliability, and Tendermint `status` freshness probed every minute from three regions and published under CC BY 4.0 alongside the open-source harness.
 
+## Comparing hosted API plans
+
+For a broader Osmosis provider shortlist, use [Chain.Love](https://chain.love)
+as a starting point, then verify the selected plan with its provider.
+The directory is not an RPC endpoint or a certification of plan capabilities.
+
+Match the interface to the client: CometBFT RPC, REST/LCD and gRPC are
+separate services, even when a provider offers all three. For subscriptions,
+check WebSocket access and connection limits; a REST URL cannot replace the
+RPC WebSocket endpoint. For historical queries, confirm both the chain
+(`osmosis-1` for mainnet) and the retained height range for the interface you
+will actually use. A provider's current-state endpoint does not establish
+archive coverage.
+
+Compare request quotas and throttling behavior against your workload before
+replacing the public endpoints above. Hosted chain APIs also do not replace
+SQS routing or Numia's indexed datasets described below.
+
 ## Indexed Data and Routing
 
 For historical, analytical, and indexed Osmosis chain data such as token prices, historical liquidity, APRs, trading-view feeds, and similar processed data, use [Numia](https://www.numia.xyz). Numia provides managed indexers, REST endpoints, and a SQL data warehouse covering Osmosis and the wider Cosmos ecosystem. Access requires an API key; sign up via the [Numia portal](https://www.numia.xyz).
