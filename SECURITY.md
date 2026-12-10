@@ -12,7 +12,7 @@ Include the affected file or URL, steps to reproduce, and the impact you believe
 
 ## Out of scope
 
-The following are not considered vulnerabilities:
+The following are not vulnerabilities and are not eligible for a bounty:
 
 - **Public client-side keys.** The Algolia DocSearch search-only API key is shipped to every visitor's browser so the search box works. It is read-only by design, whether it appears in the published site, the repository, or its git history. The keys with write access to the search index are stored as GitHub Actions secrets and are not in this repository.
 - Credentials in git history that have already been rotated or revoked.
@@ -22,4 +22,4 @@ The following are not considered vulnerabilities:
 
 ## Bug bounty
 
-Osmosis no longer offers rewards for vulnerability reports, for this repository or any other Osmosis repository.
+Osmosis does not run an official bug bounty program for this repository. Rewards for high and critical findings across Osmosis are covered by the [Osmosis security policy](https://github.com/osmosis-labs/osmosis/blob/main/SECURITY.md#bug-bounty).
