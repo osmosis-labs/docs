@@ -73,8 +73,9 @@ Additionally, you can run the Osmosis front-end on your own computer by followin
 
 ## Chain Registry
 
-Chain registry repo contains a chain.json and assetlist.json for a number of cosmos-sdk based chains. A chain.json contains data that makes it easy to start running or interacting with a node.
-- [https://github.com/cosmos/chain-registry](https://github.com/cosmos/chain-registry)
+The [Cosmos Chain Registry](https://github.com/cosmos/chain-registry) is the source of truth for community-run Osmosis RPC, REST and gRPC endpoints. Providers add and maintain their own entries in the `apis` section of [`osmosis/chain.json`](https://github.com/cosmos/chain-registry/blob/master/osmosis/chain.json) (and [`testnets/osmosistestnet/chain.json`](https://github.com/cosmos/chain-registry/blob/master/testnets/osmosistestnet/chain.json) for `osmo-test-5`), and wallets and tooling read the same data. The same file also holds the chain id, fee tokens, seeds and peers needed to run or connect to a node.
+
+To browse the registered endpoints with their current health, use [cosmos.directory/osmosis](https://cosmos.directory/osmosis), which is built from the registry.
 
 ## Explorers
 
@@ -97,6 +98,8 @@ The following is a list of explorers available.
 
 
 ## Infrastructure Providers
+
+The providers below offer hosted or paid Osmosis plans. For the full set of community-run public endpoints, see the [Chain Registry](#chain-registry) above; providers that want to be listed should add their endpoints there.
 
 - [QuickNode](https://www.quicknode.com/chains/osmosis) is a developer tooling platform offering a wide range of services including RPC APIs, data streams, cloud functions, a marketplace of third-party services, and more. [Sign in](https://dashboard.quicknode.com/) to launch an Osmosis RPC endpoint.
 - [All That Node](https://www.allthatnode.com/osmosis.dsrv) : `https://www.allthatnode.com/osmosis.dsrv`
