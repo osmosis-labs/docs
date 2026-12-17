@@ -228,7 +228,7 @@ osmosisd tx wasm instantiate $CODE_ID "$INIT" \
 - `--label` : human-readable name for this contract in lists.
 - `--no-admin` : you must set this explicitly if you don’t want an admin.
 
-If you have succeeded in instantiating the contract, you can search for output `txhash` in [Celatone](https://celatone.osmosis.zone/osmo-test-5) to verify your deployment.
+If you have succeeded in instantiating the contract, you can search for output `txhash` on the [Mintscan testnet explorer](https://www.mintscan.io/osmosis-testnet) to verify your deployment.
 
 Get the contract address using the command following:
 
@@ -280,9 +280,5 @@ osmosisd tx wasm execute $CONTRACT_ADDR "$RESET" --from wallet --gas-prices 0.05
 ```
 
 ![](https://user-images.githubusercontent.com/70956926/172295239-ddf95369-5b9a-4096-a84d-aecc1ef30484.png)
-
-## Contract explorer
-
-If you prefer a GUI to interact with your deployed contract, use [Celatone](https://celatone.osmosis.zone/osmo-test-5). Connect your wallet, look up your `CODE_ID` or `CONTRACT_ADDR`, and you can instantiate new contracts, run queries, and execute messages without leaving the browser.
 
 Congratulations! Now you deployed your wasm smart contract on Osmosis Testnet successfully.
