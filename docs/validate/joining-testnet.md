@@ -104,7 +104,7 @@ wget -O $HOME/.osmosisd/config/genesis.json https://genesis.testnet.osmosis.zone
 Copy the current osmosisd binary into the cosmovisor/genesis folder:
 
 ```bash
-cp $GOPATH/bin/osmosisd ~/.osmosisd/cosmovisor/genesis/bin
+cp $(go env GOPATH)/bin/osmosisd ~/.osmosisd/cosmovisor/genesis/bin
 ```
 
 To check your work, ensure the version of cosmovisor and osmosisd are the same:
