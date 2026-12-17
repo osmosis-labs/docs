@@ -51,19 +51,19 @@ osmosisd validate-genesis
 
 ### Go Requirement
 
-You will need to be running go1.23.4 for this version of Osmosis. You can check if you are running go1.23.4 with the following command:
+You will need to be running go1.25.0 or newer for this version of Osmosis. You can check if you are running go1.25.0 or newer with the following command:
 
 ```{.sh}
 go version
 ```
 
-If this does not say go1.23.4, you need to upgrade/downgrade. One of the many ways to upgrade/downgrade to/from go1.23.4 on linux is as follows:
+If this does not say go1.25.0 or newer, you need to upgrade. One of the many ways to upgrade to go1.25.0 on linux is as follows:
 
 ```{.sh}
 sudo rm -rvf /usr/local/go/
-wget https://golang.org/dl/go1.23.4.linux-amd64.tar.gz
-sudo tar -C /usr/local -xzf go1.23.4.linux-amd64.tar.gz
-rm go1.23.4.linux-amd64.tar.gz
+wget https://golang.org/dl/go1.25.0.linux-amd64.tar.gz
+sudo tar -C /usr/local -xzf go1.25.0.linux-amd64.tar.gz
+rm go1.25.0.linux-amd64.tar.gz
 ```
 ### Memory Requirements
 
