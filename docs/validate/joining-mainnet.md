@@ -60,9 +60,7 @@ go version
 If this does not say go1.25.0 or newer, you need to upgrade. One of the many ways to upgrade on linux is as follows (go1.26.10 is the version the release is built with):
 
 ```{.sh}
-sudo rm -rvf /usr/local/go/
-wget https://go.dev/dl/go1.26.10.linux-amd64.tar.gz
-sudo tar -C /usr/local -xzf go1.26.10.linux-amd64.tar.gz
+wget https://go.dev/dl/go1.26.10.linux-amd64.tar.gz && sudo rm -rvf /usr/local/go/ && sudo tar -C /usr/local -xzf go1.26.10.linux-amd64.tar.gz
 rm go1.26.10.linux-amd64.tar.gz
 ```
 ### Memory Requirements
@@ -104,7 +102,7 @@ You may leave out `UNSAFE_SKIP_BACKUP=true`, however the backup takes a decent a
 Copy the current osmosisd binary into the cosmovisor/genesis folder:
 
 ```bash
-cp $GOPATH/bin/osmosisd ~/.osmosisd/cosmovisor/genesis/bin
+cp $(go env GOPATH)/bin/osmosisd ~/.osmosisd/cosmovisor/genesis/bin
 ```
 
 To check your work, confirm that the daemon version reported by `cosmovisor version` matches the output of `osmosisd version` (the `cosmovisor version` output includes both Cosmovisor's own version and the version of the daemon binary it found):

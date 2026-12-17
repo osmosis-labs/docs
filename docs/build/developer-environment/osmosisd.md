@@ -61,10 +61,9 @@ sudo apt install git build-essential ufw curl jq snapd --yes
 Install go from the official [Go downloads](https://go.dev/dl/) page and add it to your `PATH`:
 
 ```bash
-wget https://go.dev/dl/go1.26.10.linux-amd64.tar.gz
-sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.26.10.linux-amd64.tar.gz
+wget https://go.dev/dl/go1.26.10.linux-amd64.tar.gz && sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.26.10.linux-amd64.tar.gz
 rm go1.26.10.linux-amd64.tar.gz
-echo 'export PATH=$PATH:/usr/local/go/bin:$HOME/go/bin' >> ~/.bashrc
+echo 'export PATH=/usr/local/go/bin:$HOME/go/bin:$PATH' >> ~/.bashrc
 ```
 
 After installed, open new terminal to properly load go
