@@ -58,10 +58,13 @@ Install make and gcc.
 sudo apt install git build-essential ufw curl jq snapd --yes
 ```
 
-Install go:
+Install go from the official [Go downloads](https://go.dev/dl/) page and add it to your `PATH`:
 
 ```bash
-wget -q -O - https://git.io/vQhTU | bash -s -- --version 1.23.4
+wget https://go.dev/dl/go1.26.10.linux-amd64.tar.gz
+sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.26.10.linux-amd64.tar.gz
+rm go1.26.10.linux-amd64.tar.gz
+echo 'export PATH=$PATH:/usr/local/go/bin:$HOME/go/bin' >> ~/.bashrc
 ```
 
 After installed, open new terminal to properly load go
@@ -90,11 +93,11 @@ If you came from the mainnet node instruction, [click here to return](/validate/
 
 If you are developing on Osmosis rather than just running the binary, build from the source code directly so you can compile and test local changes.
 
-Osmosis currently uses Go 1.25 or newer to compile the code (see [`go.mod`](https://github.com/osmosis-labs/osmosis/blob/main/go.mod) for the canonical version). Install [Go 1.25 or newer](https://go.dev/doc/install) and verify it:
+Osmosis currently uses Go 1.25 or newer to compile the code (see [`go.mod`](https://github.com/osmosis-labs/osmosis/blob/v32.0.4/go.mod) at the release tag for the canonical version). Install [Go 1.25 or newer](https://go.dev/doc/install) and verify it:
 
 ```sh
 $ go version
-go version go1.25.0 darwin/amd64
+go version go1.26.10 darwin/amd64
 ```
 
 Get the source by [downloading a release](https://github.com/osmosis-labs/osmosis/releases) or [cloning the git repository](https://github.com/osmosis-labs/osmosis), then build:

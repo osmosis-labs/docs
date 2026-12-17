@@ -57,13 +57,13 @@ You will need to be running go1.25.0 or newer for this version of Osmosis. You c
 go version
 ```
 
-If this does not say go1.25.0 or newer, you need to upgrade. One of the many ways to upgrade to go1.25.0 on linux is as follows:
+If this does not say go1.25.0 or newer, you need to upgrade. One of the many ways to upgrade on linux is as follows (go1.26.10 is the version the release is built with):
 
 ```{.sh}
 sudo rm -rvf /usr/local/go/
-wget https://golang.org/dl/go1.25.0.linux-amd64.tar.gz
-sudo tar -C /usr/local -xzf go1.25.0.linux-amd64.tar.gz
-rm go1.25.0.linux-amd64.tar.gz
+wget https://go.dev/dl/go1.26.10.linux-amd64.tar.gz
+sudo tar -C /usr/local -xzf go1.26.10.linux-amd64.tar.gz
+rm go1.26.10.linux-amd64.tar.gz
 ```
 ### Memory Requirements
 
