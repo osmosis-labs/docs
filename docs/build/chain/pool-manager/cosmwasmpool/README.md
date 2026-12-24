@@ -367,13 +367,13 @@ osmosisd q wasm params
 code_upload_access:
   address: ""
   addresses:
-  - osmo1cd4nn8yzdrrsfqsmmvaafq8r03xn38qgqt8fzh
-  - osmo1wl59k23zngj34l7d42y9yltask7rjlnxgccawc7ltrknp6n52fps94qsjd
-  - osmo19vxp8vq8qm368dr026qxh8v82satwaf79y235lfv6wmgpwxx8dtskedaku
   - osmo1e0x2hnhhwyek7eq3kcxu2x6pt77wdnwz0lutz9fespdr9utq963qr0y5p5
-  - osmo14n3a65fnqz9jve85l23al6m3pjugf0atvrfqh5
-  - osmo15wna5dwylkuzvljsudyn6zfsd4zl0rkg5ge888mzk4vtnjpp0z5q4e9w58
   - osmo1r02tlyyaqs6tmrfa4jf37t7ewuxr57qp8ghzly
+  - osmo1ae2z8svz9nvklt94mvrskr7kdwy0qrlrsehe6f
+  - osmo1dpaaxgw4859qhew094s87l0he8tfea3lv30jfc
+  - osmo1raa4kyx5ypz75qqk3566c6slx2mw3qzsu6rymw
+  - osmo1559zgk3mxm00qtr0zu2x5n4rh5vw704q4mp2tn
+  - osmo1rxjakgd8yhks2j7hc7pt6a22z3zd64grexpyf7
   permission: AnyOfAddresses
 instantiate_default_permission: Everybody
 ```
