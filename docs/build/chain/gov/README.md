@@ -146,7 +146,7 @@ A software upgrade is a message-based proposal wrapping `MsgSoftwareUpgrade`:
       "plan": {
         "name": "v31",
         "height": "12345678",
-        "info": "https://raw.githubusercontent.com/osmosis-labs/osmosis/main/networks/osmosis-1/upgrades/v31/mainnet/upgrade_binaries.json"
+        "info": "https://raw.githubusercontent.com/osmosis-labs/osmosis/main/networks/osmosis-1/upgrades/v31/mainnet/v31_binaries.json"
       }
     }
   ],

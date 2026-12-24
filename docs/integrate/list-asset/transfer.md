@@ -27,15 +27,15 @@ IBC transfers can be enabled:
 To ensure a smooth user experience, Osmosis assumes all tokens will be transferred through a single designated IBC channel between Osmosis and the counterparty zone.
 
 Recommended readings:
-* [IBC Overview](https://ibc.cosmos.network/main/ibc/overview) - To understand IBC components, including clients, connections, proofs, paths, and channels.
-* [How to Upgrade IBC Chains and their Clients](https://ibc.cosmos.network/main/ibc/upgrades/quick-guide)
+* [IBC Overview](https://ibcprotocol.dev/docs/ibc-go/latest/ibc/overview) - To understand IBC components, including clients, connections, proofs, paths, and channels.
+* [How to Upgrade IBC Chains and their Clients](https://ibcprotocol.dev/docs/ibc-go/latest/ibc/upgrades/quick-guide)
 
 ### Not on a Cosmos-SDK chain?
 Assets from non-Cosmos ecosystems (such as EVM chains) reach Osmosis through bridges rather than a direct IBC connection. Osmosis supports bridging via [Axelar](https://axelar.network/), adopted as a canonical bridge via [Proposal 206](https://www.mintscan.io/osmosis/proposals/206), which covers Ethereum and other major networks.
 
 A token bridged in this way arrives on Osmosis as a fungible denom and can then be listed and traded like any other asset.
 
-Axelar is not the only route. The Osmosis frontend integrates bridge and cross-chain transfer providers directly, including [Skip Go](https://skip.build/) for route aggregation, [Squid](https://www.squidrouter.com/), [Nomic](https://nomic.io/) (BTC), and [Wormhole](https://wormhole.com/). Bridged variants of major assets (e.g., USDC, ETH, BTC) are typically folded into a single canonical [alloyed asset](/integrate/features/transmuter), so users trade one representation regardless of which bridge carried the underlying tokens.
+Axelar is not the only route. The Osmosis frontend integrates bridge and cross-chain transfer providers directly, including [Skip Go](https://docs.skip.build/go) for route aggregation, [Squid](https://www.squidrouter.com/), [Nomic](https://nomic.io/) (BTC), and [Wormhole](https://wormhole.com/). Bridged variants of major assets (e.g., USDC, ETH, BTC) are typically folded into a single canonical [alloyed asset](/integrate/features/transmuter), so users trade one representation regardless of which bridge carried the underlying tokens.
 
 ## Setting up and operating a relayer to Osmosis
 Relayers are responsible of transferring IBC packets between Osmosis chain and the native chain of an asset. All Osmosis 'deposits' and 'withdrawals' are IBC transfers which dedicated relayers process.
