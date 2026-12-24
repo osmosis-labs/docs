@@ -46,7 +46,7 @@ The permanent destruction of coins from the total supply.
 
 ## Commission
 
-The percentage of staking rewards a validator will keep before distributing the rest of the rewards to delegators. Commission is a validator's income. Validators set their own commission rates. As of this writing, commission must be greater than or equal to 5% 
+The percentage of staking rewards a validator will keep before distributing the rest of the rewards to delegators. Commission is a validator's income. Validators set their own commission rates. As of this writing, commission must be greater than or equal to 10% 
 
 ## Community pool
 

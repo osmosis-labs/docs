@@ -70,7 +70,7 @@ After installed, open new terminal to properly load go
 
 ## Install Osmosis Binary
 
-Clone the osmosis repo and check out the current mainnet release tag (replace `v32.0.4` below with the latest tag from the [Osmosis releases](https://github.com/osmosis-labs/osmosis/releases) page):
+Clone the osmosis repo and check out the current mainnet release tag (replace `v33.0.0` below with the latest tag from the [Osmosis releases](https://github.com/osmosis-labs/osmosis/releases) page):
 
 
 ```bash
@@ -78,7 +78,7 @@ cd $HOME
 git clone https://github.com/osmosis-labs/osmosis
 cd osmosis
 
-git checkout v32.0.4
+git checkout v33.0.0
 
 make install
 ```
@@ -92,7 +92,7 @@ If you came from the mainnet node instruction, [click here to return](/validate/
 
 If you are developing on Osmosis rather than just running the binary, build from the source code directly so you can compile and test local changes.
 
-Osmosis currently uses Go 1.25 or newer to compile the code (see [`go.mod`](https://github.com/osmosis-labs/osmosis/blob/v32.0.4/go.mod) at the release tag for the canonical version). Install [Go 1.25 or newer](https://go.dev/doc/install) and verify it:
+Osmosis currently uses Go 1.26 or newer to compile the code (see [`go.mod`](https://github.com/osmosis-labs/osmosis/blob/v33.0.0/go.mod) at the release tag for the canonical version). Install [Go 1.26 or newer](https://go.dev/doc/install) and verify it:
 
 ```sh
 $ go version
