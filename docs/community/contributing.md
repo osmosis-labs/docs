@@ -42,17 +42,17 @@ To contribute a change proposal, use the following workflow:
 
 ### Pointing at a Cosmos SDK fork
 
-Osmosis uses the upstream Cosmos SDK and CometBFT, plus a fork of the SDK `store` module. The fork is wired in through a `replace`
-directive in `go.mod` rather than by vendoring, and there is no `vendor/` directory in the repo.
+Osmosis runs a fork of the Cosmos SDK and a separately tagged fork of its `store` module. They are wired in through `replace`
+directives in `go.mod` rather than by vendoring, and there is no `vendor/` directory in the repo.
 
-The replace carries comments recording the fork branch, the commit, and the release tag it maps to,
+Each replace carries comments recording the fork branch, the commit, and the release tag it maps to,
 for example:
 
 ```go
-// Direct cosmos-sdk branch link: https://github.com/osmosis-labs/cosmos-sdk/tree/osmo-v28/0.50.11/store, current branch: osmo-v28/0.50.11
-// Direct commit link: https://github.com/osmosis-labs/cosmos-sdk/commit/eb1a8e88a4ddf77bc2fe235fc07c57016b7386f0
-// Direct tag link: https://github.com/osmosis-labs/cosmos-sdk/releases/tag/store/v1.1.1-v0.50.11-v28-osmo-2
-cosmossdk.io/store => github.com/osmosis-labs/cosmos-sdk/store v1.1.1-v0.50.11-v28-osmo-2
+// Direct cosmos-sdk branch link: https://github.com/osmosis-labs/cosmos-sdk/tree/osmo-v30/0.50.14, current branch: osmo-v30/0.50.14
+// Direct commit link: https://github.com/osmosis-labs/cosmos-sdk/commit/1f78f02de9b2f60779c5062686201b45361fcb3f
+// Direct tag link: https://github.com/osmosis-labs/cosmos-sdk/releases/tag/v0.50.14-v30-osmo
+github.com/cosmos/cosmos-sdk => github.com/osmosis-labs/cosmos-sdk v0.50.14-v30-osmo
 ```
 
 To move Osmosis onto a new fork revision:
