@@ -42,7 +42,7 @@ To contribute a change proposal, use the following workflow:
 
 ### Pointing at a Cosmos SDK fork
 
-Osmosis runs a fork of the Cosmos SDK and of CometBFT. They are wired in through `replace`
+Osmosis runs a fork of the Cosmos SDK and a separately tagged fork of its `store` module. They are wired in through `replace`
 directives in `go.mod` rather than by vendoring, and there is no `vendor/` directory in the repo.
 
 Each replace carries comments recording the fork branch, the commit, and the release tag it maps to,

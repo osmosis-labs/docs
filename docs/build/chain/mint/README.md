@@ -168,7 +168,7 @@ List all current mint parameters in json format by:
 osmosisd query mint params -o json | jq
 ```
 
-Example Osmosis mainnet output, queried on 2026-10-31:
+Example Osmosis mainnet output, queried on 2026-12-24:
 
 ```json
 {
@@ -184,12 +184,7 @@ Example Osmosis mainnet output, queried on 2026-10-31:
       "developer_rewards": "0.000000000000000000",
       "community_pool": "1.000000000000000000"
     },
-    "weighted_developer_rewards_receivers": [
-      {
-        "address": "osmo1f3w7ved2murkx4rg9qw8fyk5mfk2285hzzsxh5",
-        "weight": "1.000000000000000000"
-      }
-    ],
+    "weighted_developer_rewards_receivers": [],
     "minting_rewards_distribution_start_epoch": "100000000"
   }
 }
@@ -214,7 +209,7 @@ List the current epoch provisions:
 osmosisd query mint epoch-provisions
 ```
 
-Example Osmosis mainnet response, queried on 2026-10-31:
+Example Osmosis mainnet response, queried on 2026-12-24:
 
 ```yaml
 epoch_provisions: "121765601217.656011811263318112"
@@ -243,7 +238,7 @@ inflation: "0.000000000000000000"
 
 ### Mainnet Configuration Snapshot
 
-`mint` **module: Network parameter effects and configuration queried on 2026-10-31**
+`mint` **module: Network parameter effects and configuration queried on 2026-12-24**
 
 The following tables show overall effects on different configurations of the `mint` related network parameters:
 
