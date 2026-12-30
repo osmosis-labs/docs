@@ -38,7 +38,7 @@ osmosisd init NODE_NAME --chain-id=osmosis-1
 Download and place the genesis file in the osmosis config folder:
 
 ```
-wget -O ~/.osmosisd/config/genesis.json https://genesis.osmosis.zone/genesis.json
+wget -O ~/.osmosisd/config/genesis.json https://osmosis.fra1.digitaloceanspaces.com/osmosis-1/genesis.json
 ```
 
 Check that the downloaded file is a valid genesis before continuing:
