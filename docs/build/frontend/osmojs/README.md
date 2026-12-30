@@ -10,7 +10,7 @@
   <a href="https://github.com/osmosis-labs/osmojs/actions/workflows/run-tests.yaml">
     <img height="20" src="https://github.com/osmosis-labs/osmojs/actions/workflows/run-tests.yaml/badge.svg" />
   </a>
-   <a href="https://github.com/osmosis-labs/osmojs/blob/main/LICENSE"><img height="20" src="https://img.shields.io/badge/license-MIT-blue.svg"/></a>
+   <a href="https://github.com/osmosis-labs/osmojs/blob/main/LICENSE-MIT"><img height="20" src="https://img.shields.io/badge/license-MIT-blue.svg"/></a>
    <a href="https://www.npmjs.com/package/osmojs"><img height="20" src="https://img.shields.io/github/package-json/v/osmosis-labs/osmojs?filename=packages%2Fosmojs%2Fpackage.json"/></a>
 </p>
 
@@ -304,7 +304,7 @@ const {
 
 The [Create Interchain App examples](https://github.com/hyperweb-io/create-interchain-app/tree/main/examples) demonstrate how to assemble generated clients, wallet integration, and transaction flows in complete applications.
 
-You can also refer to the [osmojs documentation](https://github.com/osmosis-labs/osmojs/tree/main/packages/osmojs/docs) for further documentations on osmojs usage.
+You can also refer to the [osmojs documentation](https://docs.hyperweb.io/osmojs) for further documentations on osmojs usage.
 
 ## Credits
 
